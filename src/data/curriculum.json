@@ -1019,11 +1019,6 @@
       "link": "https://github.com/saviogodinho2002/copia-The-Knob-e-Switch-Computer"
     },
     {
-      "nome": "Corta Fácil – Editor de vídeo em Python",
-      "descricao": "Interface gráfica em Python que corta vídeos em partes e junta os trechos num único arquivo, usando o FFmpeg sem perder qualidade.",
-      "link": "https://github.com/saviogodinho2002/corta-facil"
-    },
-    {
       "nome": "Analisador de Expressões – Kotlin",
       "descricao": "Interpreta expressões matemáticas usando só recursão e regex, respeitando a precedência e corrigindo parênteses desbalanceados e sinais repetidos.",
       "link": "https://github.com/saviogodinho2002/Analisador-de-expressao"

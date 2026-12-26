@@ -1019,11 +1019,6 @@
       "link": "https://github.com/saviogodinho2002/copia-The-Knob-e-Switch-Computer"
     },
     {
-      "nome": "Corta Fácil – Python video editor",
-      "descricao": "Python desktop app that splits videos into parts and joins clips into a single file, using FFmpeg without losing quality.",
-      "link": "https://github.com/saviogodinho2002/corta-facil"
-    },
-    {
       "nome": "Expression Parser – Kotlin",
       "descricao": "Evaluates math expressions using only recursion and regex, respecting precedence and fixing unbalanced parentheses and repeated signs.",
       "link": "https://github.com/saviogodinho2002/Analisador-de-expressao"
