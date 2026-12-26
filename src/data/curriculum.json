@@ -1004,6 +1004,11 @@
   ],
   "projetos_codigo": [
     {
+      "nome": "AutoPlantão – App desktop com IA local",
+      "descricao": "App open source para Windows, Linux e macOS que acompanha grupos de plantão no WhatsApp e responde \"Eu pego\" sozinho quando a oferta bate com os critérios do médico. Um modelo de IA rodando no próprio computador só extrai os dados da oferta e regras fixas decidem, sem enviar mensagens para fora nem custo de API.",
+      "link": "https://github.com/saviogodinho2002/autoplantao"
+    },
+    {
       "nome": "DriftGuard – Pacote Laravel com IA",
       "descricao": "Pacote open source publicado no Packagist que mantém a documentação dos models Eloquent sincronizada com o código, extraindo a estrutura por reflection e usando IA só para sugerir descrições, aplicadas após revisão humana.",
       "link": "https://github.com/saviogodinho2002/driftguard"

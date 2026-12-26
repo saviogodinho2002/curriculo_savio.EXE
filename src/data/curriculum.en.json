@@ -1004,6 +1004,11 @@
   ],
   "projetos_codigo": [
     {
+      "nome": "AutoPlantão – Desktop app with local AI",
+      "descricao": "Open source app for Windows, Linux and macOS that watches medical shift groups on WhatsApp and automatically replies \"Eu pego\" (I'll take it) when an offer matches the doctor's criteria. A local AI model only extracts the offer details and fixed rules make the decision, so no messages leave the machine and there is no API cost.",
+      "link": "https://github.com/saviogodinho2002/autoplantao"
+    },
+    {
       "nome": "DriftGuard – AI-assisted Laravel package",
       "descricao": "Open source package published on Packagist that keeps Eloquent model documentation in sync with the code, extracting structure through reflection and using AI only to suggest descriptions, applied after human review.",
       "link": "https://github.com/saviogodinho2002/driftguard"
